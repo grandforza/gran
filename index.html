@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STRADA — PASSO SERA | Italian mountain road driving game</title>
+<meta name="description" content="Drive 24 km from an alpine lake to the Italian coast. Three sports cars, six stages, time trials and racing, in your browser.">
+<meta property="og:title" content="STRADA — PASSO SERA"><meta property="og:image" content="images/share.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'><path fill='%23c6a15b' d='M0 1h9L4.5 9z'/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;500&family=Michroma&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div id="loader" aria-hidden="true">STRADA<i></i></div><div id="cursor" aria-hidden="true"></div>
+<header><a class="logo" href="#top">STRADA</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="#about">The road</a><a href="#garage">Cars</a><a href="#gallery">Gallery</a><a href="#play">Play</a><a href="#founders">Founders</a></nav></header>
+<main id="top">
+<section class="hero">
+<!-- Video option: replace this img with <video class="bg" autoplay muted loop playsinline poster="images/lake-corsa.webp" src="video/drive.mp4"></video> -->
+<img class="bg" src="images/lake-corsa.webp" srcset="images/lake-corsa-sm.webp 800w,images/lake-corsa.webp 1920w" sizes="100vw" alt="Red Corsa 6S on a wet road beside an alpine lake" fetchpriority="high">
+<div><h1>STRADA<small>PASSO SERA</small></h1><p>Every road has a story. Make yours.</p><a class="btn" href="#play">PLAY NOW</a></div></section>
+
+<section id="about" class="wrap"><h2>From the lake to the sea</h2>
+<p class="lead">Take the wheel on a 24 km mountain drive from an alpine lake to Punta Stella on the Italian coast. Six stages, three sports cars, time trials and racing.</p>
+<ol class="route"><li><b>Lago di Sera</b>Starting grid</li><li><b>Bosco Verde</b>Forest, bridge and rain</li><li><b>San Luca</b>Lamplit village streets</li><li><b>Punta Stella</b>The coast</li></ol>
+<div class="split"><img src="images/cockpit-town.webp" loading="lazy" width="1920" height="1080" alt="Cockpit view driving through a rainy village">
+<div><h3>Behind the wheel</h3><p>Switch camera as you drive, from a detailed cockpit with working gauges and wipers to a view behind the car.</p>
+<dl><dt>W</dt><dd>Drive</dd><dt>A D</dt><dd>Steer</dd><dt>S</dt><dd>Brake</dd><dt>C</dt><dd>Camera</dd><dt>Esc</dt><dd>Menu</dd></dl>
+<p class="note">[Add: touch and gamepad support, game modes in detail, progression.]</p></div></div></section>
+
+<section id="garage" class="wrap"><h2>Choose your Verona</h2>
+<div class="tabs" role="group" aria-label="Car"><button data-car="0" aria-pressed="true">Corsa 6S</button><button data-car="1" aria-pressed="false">Falco R</button><button data-car="2" aria-pressed="false">Strale 82</button></div>
+<figure><img id="carImg" src="images/tunnel.webp" loading="lazy" width="1920" height="1080" alt="Corsa 6S"><figcaption id="carText" aria-live="polite">Red coupé with tricolore stripe and gold wheels.</figcaption></figure></section>
+
+<section id="gallery" class="wrap"><h2>Postcards from the pass</h2><div id="grid"></div></section>
+
+<section id="play" class="wrap"><h2>Your drive starts here</h2>
+<div id="stage"><div id="cover"><button class="btn" id="load">Start the game</button><p id="status" role="status">Best with a keyboard.</p></div></div>
+<div class="bar"><button id="full" disabled>Fullscreen</button><button id="fail" hidden>Game not showing?</button></div></section>
+<section id="founders" class="wrap"><h2>Founders</h2><div class="people">
+<div><h3>Methuka Wimalasiri</h3><p>Full owner of the game</p></div>
+<div><h3>Toront David</h3><p>Module creator</p></div></div></section>
+</main>
+<footer>STRADA — PASSO SERA</footer><a id="up" href="#top" aria-label="Back to top">↑</a>
+<dialog id="box" aria-label="Screenshot viewer"><img alt=""><div><button data-step="-1">Previous</button><button data-close>Close</button><button data-step="1">Next</button></div></dialog>
+<script src="js/gallery-data.js"></script><script src="js/main.js"></script></body></html>
